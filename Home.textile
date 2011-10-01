@@ -5,4 +5,4 @@ Spree is a complete open source commerce solution for Ruby on Rails.  Feel free 
 
 Please visit our website to learn more about "Spree: Open Source Commerce for Ruby on Rails":http://spreecommerce.com
 
-We have "comprehensive documentation":http://spreecommerce.com/documentation/index.html on the main site. Please use this documentation instead of the wiki (which is no longer being maintained.)
+We have "comprehensive documentation":http://spreecommerce.com/documentation/overview.html on the main site. Please use this documentation instead of the wiki (which is no longer being maintained.)
