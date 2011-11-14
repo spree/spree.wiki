@@ -1,5 +1,5 @@
 !http://spreecommerce.com/images/logo-tm.png?1321130074!
-**Welcome Github User**
+**Welcome Github User!**
 
 Spree is a complete open source commerce solution for Ruby on Rails.  Feel free to "fork" this project and use it to provide patches and other improvements for the project.
 
