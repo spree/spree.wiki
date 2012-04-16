@@ -1,5 +1,7 @@
 This document will eventually detail the full release procedure for Spree.
 
+1. All deprecations in the previous release (i.e. things marked with a deprecation warning) are now removable. Ensure that this has happened.
+1. Anything that *should* be deprecated by the *next* release should be marked with a deprecation warning *now*. Nothing that people rely on should ever be removed in a patch or minor release *without* a deprecation warning.
 1. ALL BUILDS ARE GREEN.
 1. Update the Getting Started guide to specify correct version of Rails.
 1. Update version number in generation message in `cmd/lib/spree_cmd/extension.rb`
