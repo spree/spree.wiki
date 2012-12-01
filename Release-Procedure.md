@@ -8,5 +8,4 @@ This document will eventually detail the full release procedure for Spree.
    * `SPREE_VERSION`
    * `cmd/lib/spree_cmd/extension.rb`
    * `core/lib/spree/core/version.rb`
-1. Release new versions of spree_skrill and spree_usa_epay
 1. Tag and deploy new versions of the guides
