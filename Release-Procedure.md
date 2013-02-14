@@ -8,4 +8,6 @@ This document will eventually detail the full release procedure for Spree.
    * `SPREE_VERSION`
    * `cmd/lib/spree_cmd/extension.rb`
    * `core/lib/spree/core/version.rb`
+1. Ensure spree_auth_devise is updated with a new stable branch if releasing a new minor version.
+1. Point places in Spree reference spree_auth_devise to new stable branch.
 1. Tag and deploy new versions of the guides
