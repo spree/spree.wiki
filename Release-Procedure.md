@@ -8,6 +8,18 @@ This document will eventually detail the full release procedure for Spree.
    * `SPREE_VERSION`
    * `cmd/lib/spree_cmd/extension.rb`
    * `core/lib/spree/core/version.rb`
+1. Tag git repository
+   * `git tag v1.1.6`
+1. Update version number in the files above to next version.beta (1.1.7.beta) -- DO NOT TAG
+1. Checkout the tag commit
+   * `git checkout gitref`
+1. Build the Gem
+1. `bundle exec rake gem:install`
+1. `gem list spree` to verify all the components were built
+1. Verify local build with new rails app
+1. `bundle exec rake gem:release`
+
+
 1. Ensure spree_auth_devise is updated with a new stable branch if releasing a new minor version.
 1. Point places in Spree reference spree_auth_devise to new stable branch.
 1. Tag and deploy new versions of the guides
