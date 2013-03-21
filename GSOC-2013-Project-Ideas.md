@@ -79,3 +79,17 @@ Someone with a grasp of algorithms and machine learning.
 _Technologies Involved:_
 
 Ruby on Rails
+
+### Daily Deal Extension
+
+_Summary:_
+
+A commonly requested feature is the ability to do "Daily Deals", where there's often only one product being sold at a time. Ideally somebody could wrap up all the relevant functionality into an extension to fulfill this need.  
+
+_Ideal For:_
+
+Someone with experience programming in Ruby on Rails. 
+
+_Technologies Involved:_
+
+Ruby on Rails
