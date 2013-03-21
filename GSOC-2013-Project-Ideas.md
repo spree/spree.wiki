@@ -12,10 +12,14 @@ When writing your proposal or asking for help from the general Spree community d
 
 ### Create Spree libraries in languages other than Ruby
 
-***
+_Summary:_ 
 
-**Summary:** Spree has an excellent REST API but the functionality would be more widely used if we wrapped this API into language-specific libraries that people would feel comfortable using. The goal would be to write several of these libraries during the project period.
+Spree has an excellent REST API but the functionality would be more widely used if we wrapped this API into language-specific libraries that people would feel comfortable using. The goal would be to write several of these libraries during the project period.
 
-**Ideal For:** Someone who has familiarity with multiple languages
+_Ideal For:_ 
 
-**Technologies Involved:** Java, C#, Objective C, Python, PHP, etc.
+Someone who has familiarity with multiple languages
+
+_Technologies Involved:_ 
+
+Java, C#, Objective C, Python, PHP, etc.
