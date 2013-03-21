@@ -51,3 +51,17 @@ Someone with an analytical mind, experience with Business Intelligence, Ruby on 
 _Technologies Involved:_
 
 Ruby on Rails, HTML, Javascript
+
+### Native Advanced Product Search
+
+_Summary:_
+
+Spree has a simple keyword search built in, and several extensions available that use 3rd party software (Solr, Sphinx) but no native solution for doing advanced searching. Store owners should be able to customize how they allow customers to search... within categories, filtering by price, product properties, etc.  
+
+_Ideal For:_
+
+Someone with an analytical mind and experience with Ruby on Rails.
+
+_Technologies Involved:_
+
+Ruby on Rails
