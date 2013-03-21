@@ -37,3 +37,17 @@ Someone who has familiarity with a mobile language (Objective C, Java, etc)
 _Technologies Involved:_
 
 Objective C, Java, Visual C++, REST
+
+### Create a Business Intelligence Reporting Interface
+
+_Summary:_
+
+Spree has a lot of product ordering data available, but doesn't do any significant reporting on it. For store owners that are interested in it, it would be nice to have the ability to generate dynamic reports based on a variety of criteria, save them, or even subscribe to them and have them sent on a scheduled basis. 
+
+_Ideal For:_
+
+Someone with an analytical mind, experience with Business Intelligence, Ruby on Rails, SQL, etc. 
+
+_Technologies Involved:_
+
+Ruby on Rails, HTML, Javascript
