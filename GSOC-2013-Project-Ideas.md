@@ -65,3 +65,17 @@ Someone with an analytical mind and experience with Ruby on Rails.
 _Technologies Involved:_
 
 Ruby on Rails
+
+### Machine Learning Product Recommendation Engine
+
+_Summary:_
+
+The biggest players in E-commerce use machine learning to target customers and products based on individual behavior and behavior of others with similar interests and buying habits. The goal would be to record enough data about user interaction (what products they viewed, what they added to their cart, what was purchased together) to be able to provide recommendations, alter search order, allow for targeted marketing, etc.     
+
+_Ideal For:_
+
+Someone with a grasp of algorithms and machine learning. 
+
+_Technologies Involved:_
+
+Ruby on Rails
