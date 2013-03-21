@@ -14,6 +14,8 @@ When writing your proposal or asking for help from the general Spree community d
 
 ***
 
-**Summary:** Spree has an excellent REST API but the functionality would be more widely used if we wrapped this API into language-specific libraries that people would feel comfortable using.
+**Summary:** Spree has an excellent REST API but the functionality would be more widely used if we wrapped this API into language-specific libraries that people would feel comfortable using. The goal would be to write several of these libraries during the project period.
+
+**Ideal For:** Someone who has familiarity with multiple languages
 
 **Technologies Involved:** Java, C#, Objective C, Python, PHP, etc.
