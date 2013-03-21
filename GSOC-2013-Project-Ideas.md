@@ -23,3 +23,17 @@ Someone who has familiarity with multiple languages
 _Technologies Involved:_ 
 
 Java, C#, Objective C, Python, PHP, etc.
+
+### Create a Skeleton Spree Mobile App
+
+_Summary:_
+
+Spree has an excellent REST API that several people have already used to create mobile applications. The goal would be to write a basic mobile application during the project period that store owners / developers could download and customize for their own publication.
+
+_Ideal For:_
+
+Someone who has familiarity with a mobile language (Objective C, Java, etc)
+
+_Technologies Involved:_
+
+Objective C, Java, Visual C++, REST
