@@ -1,7 +1,7 @@
 !http://spreecommerce.com/images/logo-tm.png?1321130074!
 **Welcome Github User!**
 
-Spree is a complete open source commerce solution for Ruby on Rails.  Feel free to "fork" this project and use it to provide patches and other improvements for the project.
+Spree is a complete open source commerce solution for Ruby on Rails. It is contributed by hundred difference contributors and maintained by the "Core Team":https://github.com/spree/spree/wiki/Core-Team. Feel free to "fork" this project and use it to provide patches and other improvements for the project.
 
 Please visit our website to learn more about "Spree: Open Source Commerce for Ruby on Rails":http://spreecommerce.com
 
