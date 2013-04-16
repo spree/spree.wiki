@@ -32,4 +32,4 @@ Roman Smirnov graduated from Tver State University with a major in condensed mat
 
 ### Trung Lê (aka [joneslee85](https://github.com/joneslee85))
 
-Trung Lê has been working with web development since 2004 as Perl and PHP developer. In 2008, he discovered Ruby and wrote few eCommerce stores based on early version of Spree. Since he's been actively contributing in Spree development as well as helping out users in IRC and mailing list. As an advocate in new technology adoption, he's behind many discussion that help shape Spree. Trung is located in Sydney, Australia
+Trung Lê has been working with web development since 2004 as Perl and PHP developer. In 2008, he discovered Ruby and wrote few eCommerce stores based on early version of Spree. Since then he's been actively contributing in Spree development as well as helping out users in IRC and mailing list. As an advocate in new technology adoption, he's behind many discussion that help shape Spree. Trung is located in Sydney, Australia
