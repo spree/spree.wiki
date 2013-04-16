@@ -20,13 +20,19 @@ Brian Quinn has been using Ruby for fun and profit since before Rails 1.0 and ha
 
 ### Paul Callaghan (aka [paulcc](https://github.com/paulcc))
 
+![Paul Callaghan](https://secure.gravatar.com/avatar/e15b99a7c8446e9c87131d687953b97d?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
+
 Paul Callaghan is an expert Haskell programmer, and has worked on natural language processing systems, and advanced programming language theory and implementation. Paul spent most of the last decade as a university lecturer. Then he taught a course on Rails to MSc students and enjoyed it way too much. Paul started using Spree in late 2008 and is currently working on a range of Spree-related projects.
 
 ### Jorge Calás (aka [calas](https://github.com/calas))
 
+![Jorge Calás](https://secure.gravatar.com/avatar/31cd6a9319e73da554d8d92bf24e471c?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
+
 Jorge Calás has been working as network administrator and software developer in the public and private sectors since 1999. After working mainly with Perl and PHP for web development he discovered Ruby three years ago and it immediately became his preferred language. Jorge found Spree in May 2008 and helped in it's first I18n backend and the preferences system. His passions are open source and paragliding. He is currently located in Madrid, Spain.
 
 ### David North (aka [davidnorth](https://github.com/davidnorth))
+
+![David North](https://secure.gravatar.com/avatar/bca6ec56a2ae3b218b95bc8cd75d6528?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
 
 David North has working in web development professionally since 1999, originally specializing in PHP. After a while spent experimenting with Java and Python he eventually switched to Rails in 2004 after the framework was featured on Slashdot. He became self-empoyed in 2005 and has been specialising in Ruby on Rails since then, working on a range of bespoke web applications as well as content management systems and e-commerce sites. David is based on Dorset, England.
 
