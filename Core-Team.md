@@ -14,3 +14,17 @@ Ryan Biggs is the Community Manager of the Spree project. He is well known in Ra
 
 Brian Quinn has been using Ruby for fun and profit since before Rails 1.0 and has been working in varying aspects of the IT industry for over 10 years. He found Spree while developing an e-commerce project for a client and has been active in the community ever since. Brian's currently a software developer for myITdepartment.ie a full service IT provider based in Ireland.
 
+### Paul Callaghan (aka [paulcc](https://github.com/paulcc))
+
+Paul Callaghan is an expert Haskell programmer, and has worked on natural language processing systems, and advanced programming language theory and implementation. Paul spent most of the last decade as a university lecturer. Then he taught a course on Rails to MSc students and enjoyed it way too much. Paul started using Spree in late 2008 and is currently working on a range of Spree-related projects.
+
+### Jorge Calás (aka [calas](https://github.com/calas))
+
+Jorge Calás has been working as network administrator and software developer in the public and private sectors since 1999. After working mainly with Perl and PHP for web development he discovered Ruby three years ago and it immediately became his preferred language. Jorge found Spree in May 2008 and helped in it's first I18n backend and the preferences system. His passions are open source and paragliding. He is currently located in Madrid, Spain.
+
+### David North (aka [davidnorth](https://github.com/davidnorth))
+
+David North has working in web development professionally since 1999, originally specializing in PHP. After a while spent experimenting with Java and Python he eventually switched to Rails in 2004 after the framework was featured on Slashdot. He became self-empoyed in 2005 and has been specialising in Ruby on Rails since then, working on a range of bespoke web applications as well as content management systems and e-commerce sites. David is based on Dorset, England.
+
+### Roman Smirnov (aka [romul](https://github.com/romul))
+Roman Smirnov graduated from Tver State University with a major in condensed matter physics. In addition to studying physics he also began programming in Delphi. A few years later Roman switched to C# (for desktop apps) and PHP (for web apps.) In late 2007, Roman became interested in Ruby and started studying Rails in Early 2008. Roman now works part time for Rails Dog and has transitioned his Russian-based web studio from PHP to Ruby. Roman is located in Tver, Russia.
