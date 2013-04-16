@@ -4,9 +4,13 @@ Spree has a core team of contributors whose members work together to maintain th
 
 ### Sean Schofield (aka [schof](https://github.com/schof))
 
+![Sean Schofield](https://secure.gravatar.com/avatar/6e0df11a3326dfcf8e81f05ffd3f5502?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
+
 Sean Schofield is the creator of the Spree project. Prior to discovering Ruby, he worked almost exclusively with Java building large scale web applications. He is a member of the Apache Software Foundation and has long history of involvement with open source, including the Struts and MyFaces projects. He is no longer using Java and works almost exclusively on projecta requiring Ruby. Sean is also the CEO and founder of Rails Dog. He is located in Washington, D.C.
 
 ### Ryan Bigg (aka [radar](https://github.com/radar))
+
+![Ryan Bigg](https://secure.gravatar.com/avatar/9a2a53db8e9b4476038c94a64b32833f?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
 
 Ryan Biggs is the Community Manager of the Spree project. He is well known in Rails community for his great contribution on the documentation for which he was awarded the Ruby Hero award in 2011. Before joining Spree, he's been traveling and co-authoring Rails 3 in Action book with Yehuda Katz. These days, you find him replying emails and helping out the Spree community in the IRC channel. Ryan is located in Melbourne, Australia.
 
@@ -27,6 +31,8 @@ Jorge Calás has been working as network administrator and software developer in
 David North has working in web development professionally since 1999, originally specializing in PHP. After a while spent experimenting with Java and Python he eventually switched to Rails in 2004 after the framework was featured on Slashdot. He became self-empoyed in 2005 and has been specialising in Ruby on Rails since then, working on a range of bespoke web applications as well as content management systems and e-commerce sites. David is based on Dorset, England.
 
 ### Roman Smirnov (aka [romul](https://github.com/romul))
+
+![Roman Smirnov](https://secure.gravatar.com/avatar/40856656035c2d76916c526ad8aa6b87?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
 
 Roman Smirnov graduated from Tver State University with a major in condensed matter physics. In addition to studying physics he also began programming in Delphi. A few years later Roman switched to C# (for desktop apps) and PHP (for web apps.) In late 2007, Roman became interested in Ruby and started studying Rails in Early 2008. Roman now works part time for Rails Dog and has transitioned his Russian-based web studio from PHP to Ruby. Roman is located in Tver, Russia.
 
