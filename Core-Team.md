@@ -16,7 +16,16 @@ Ryan Biggs is the Community Manager of the Spree project. He is well known in Ra
 
 ### Brian Quinn (aka [BDQ](https://github.com/bdq))
 
+![Briann Quinn](https://secure.gravatar.com/avatar/e6946821c84c934c60a567db6d7a164a?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
+
 Brian Quinn has been using Ruby for fun and profit since before Rails 1.0 and has been working in varying aspects of the IT industry for over 10 years. He found Spree while developing an e-commerce project for a client and has been active in the community ever since. Brian's currently a software developer for myITdepartment.ie a full service IT provider based in Ireland.
+
+
+### Trung Lê (aka [joneslee85](https://github.com/joneslee85))
+
+![Trung Lê](https://secure.gravatar.com/avatar/169264c25b4bccc3f710e4fc0c6f66fe?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
+
+Trung Lê has been working with web development since 2004 as Perl and PHP developer. In 2008, he discovered Ruby and wrote few eCommerce stores based on early version of Spree. Since then he's been actively contributing in Spree development as well as helping out users in IRC and mailing list. As an advocate in new technology adoption, he's behind many discussion that help shape Spree. Trung is located in Sydney, Australia
 
 ### Paul Callaghan (aka [paulcc](https://github.com/paulcc))
 
@@ -41,9 +50,3 @@ David North has working in web development professionally since 1999, originally
 ![Roman Smirnov](https://secure.gravatar.com/avatar/40856656035c2d76916c526ad8aa6b87?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
 
 Roman Smirnov graduated from Tver State University with a major in condensed matter physics. In addition to studying physics he also began programming in Delphi. A few years later Roman switched to C# (for desktop apps) and PHP (for web apps.) In late 2007, Roman became interested in Ruby and started studying Rails in Early 2008. Roman now works part time for Rails Dog and has transitioned his Russian-based web studio from PHP to Ruby. Roman is located in Tver, Russia.
-
-### Trung Lê (aka [joneslee85](https://github.com/joneslee85))
-
-![Trung Lê](https://secure.gravatar.com/avatar/169264c25b4bccc3f710e4fc0c6f66fe?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
-
-Trung Lê has been working with web development since 2004 as Perl and PHP developer. In 2008, he discovered Ruby and wrote few eCommerce stores based on early version of Spree. Since then he's been actively contributing in Spree development as well as helping out users in IRC and mailing list. As an advocate in new technology adoption, he's behind many discussion that help shape Spree. Trung is located in Sydney, Australia
