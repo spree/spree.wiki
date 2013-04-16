@@ -50,3 +50,10 @@ David North has working in web development professionally since 1999, originally
 ![Roman Smirnov](https://secure.gravatar.com/avatar/40856656035c2d76916c526ad8aa6b87?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
 
 Roman Smirnov graduated from Tver State University with a major in condensed matter physics. In addition to studying physics he also began programming in Delphi. A few years later Roman switched to C# (for desktop apps) and PHP (for web apps.) In late 2007, Roman became interested in Ruby and started studying Rails in Early 2008. Roman now works part time for Rails Dog and has transitioned his Russian-based web studio from PHP to Ruby. Roman is located in Tver, Russia.
+
+### Chris Mar (aka [cmar](https://github.com/cmar))
+
+![Chris Mar](https://secure.gravatar.com/avatar/eb7b6b6dc8b6d08fdf56e5f128fc454b?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
+
+BIO TO BE UPDATE
+
