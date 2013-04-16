@@ -57,3 +57,8 @@ Roman Smirnov graduated from Tver State University with a major in condensed mat
 
 BIO TO BE UPDATE
 
+### John Dyer (aka [LBrapid](https://github.com/LBrapid))
+
+![John Dyer](https://secure.gravatar.com/avatar/26d515dae439f688bc25e3843b7c7921?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
+
+BIO TO BE UPDATE
