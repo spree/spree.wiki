@@ -8,24 +8,39 @@ Spree has a core team of contributors whose members work together to maintain th
 
 Sean Schofield is the creator of the Spree project. Prior to discovering Ruby, he worked almost exclusively with Java building large scale web applications. He is a member of the Apache Software Foundation and has long history of involvement with open source, including the Struts and MyFaces projects. He is no longer using Java and works almost exclusively on projecta requiring Ruby. Sean is also the CEO and founder of Rails Dog. He is located in Washington, D.C.
 
-### Ryan Bigg (aka [radar](https://github.com/radar))
-
-![Ryan Bigg](https://secure.gravatar.com/avatar/9a2a53db8e9b4476038c94a64b32833f?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
-
-Ryan Biggs is the Community Manager of the Spree project. He is well known in Rails community for his great contribution on the documentation for which he was awarded the Ruby Hero award in 2011. Before joining Spree, he's been traveling and co-authoring Rails 3 in Action book with Yehuda Katz. These days, you find him replying emails and helping out the Spree community in the IRC channel. Ryan is located in Melbourne, Australia.
-
 ### Brian Quinn (aka [BDQ](https://github.com/bdq))
 
 ![Briann Quinn](https://secure.gravatar.com/avatar/e6946821c84c934c60a567db6d7a164a?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
 
-Brian Quinn has been using Ruby for fun and profit since before Rails 1.0 and has been working in varying aspects of the IT industry for over 10 years. He found Spree while developing an e-commerce project for a client and has been active in the community ever since. Brian's currently a software developer for myITdepartment.ie a full service IT provider based in Ireland.
+Brian Quinn has been using Ruby for fun and profit since before Rails 1.0 and has been working in varying aspects of the IT industry for over 10 years. He found Spree while developing an e-commerce project for a client and has been active in the community ever since, eventually becoming Spree Commerce's CTO.
 
+### Ryan Bigg (aka [radar](https://github.com/radar))
+
+![Ryan Bigg](https://secure.gravatar.com/avatar/9a2a53db8e9b4476038c94a64b32833f?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
+
+Ryan Bigg is the Community Manager of the Spree project. He is well known in Rails community for his great contribution on the documentation for which he was awarded the Ruby Hero award in 2011. Before joining Spree, he worked at several Rails consultancies and co-authored [Rails 3 in Action](http://manning.com/bigg2) with Yehuda Katz. These days, you find him replying emails and helping out the Spree community in the IRC channel. Ryan is located in Melbourne, Australia.
 
 ### Trung Lê (aka [joneslee85](https://github.com/joneslee85))
 
 ![Trung Lê](https://secure.gravatar.com/avatar/169264c25b4bccc3f710e4fc0c6f66fe?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
 
-Trung Lê has been working with web development since 2004 as Perl and PHP developer. In 2008, he discovered Ruby and wrote few eCommerce stores based on early version of Spree. Since then he's been actively contributing in Spree development as well as helping out users in IRC and mailing list. As an advocate in new technology adoption, he's behind many discussion that help shape Spree. Trung is located in Sydney, Australia
+Trung Lê has been working with web development since 2004 as Perl and PHP developer. In 2008, he discovered Ruby and wrote few eCommerce stores based on early version of Spree. Since then he's been actively contributing in Spree development as well as helping out users in IRC and mailing list. As an advocate in new technology adoption, he's behind many discussion that help shape Spree. Trung is located in Sydney, Australia.
+
+### Chris Mar (aka [cmar](https://github.com/cmar))
+
+![Chris Mar](https://secure.gravatar.com/avatar/eb7b6b6dc8b6d08fdf56e5f128fc454b?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
+
+BIO TO BE UPDATE
+
+### John Dyer (aka [LBrapid](https://github.com/LBrapid))
+
+![John Dyer](https://secure.gravatar.com/avatar/26d515dae439f688bc25e3843b7c7921?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
+
+BIO TO BE UPDATE
+
+## Core Alumni
+
+The following are people who have been core members of Spree, but have now moved on to other things. We thank them for their contributions.
 
 ### Paul Callaghan (aka [paulcc](https://github.com/paulcc))
 
@@ -51,14 +66,3 @@ David North has working in web development professionally since 1999, originally
 
 Roman Smirnov graduated from Tver State University with a major in condensed matter physics. In addition to studying physics he also began programming in Delphi. A few years later Roman switched to C# (for desktop apps) and PHP (for web apps.) In late 2007, Roman became interested in Ruby and started studying Rails in Early 2008. Roman now works part time for Rails Dog and has transitioned his Russian-based web studio from PHP to Ruby. Roman is located in Tver, Russia.
 
-### Chris Mar (aka [cmar](https://github.com/cmar))
-
-![Chris Mar](https://secure.gravatar.com/avatar/eb7b6b6dc8b6d08fdf56e5f128fc454b?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
-
-BIO TO BE UPDATE
-
-### John Dyer (aka [LBrapid](https://github.com/LBrapid))
-
-![John Dyer](https://secure.gravatar.com/avatar/26d515dae439f688bc25e3843b7c7921?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
-
-BIO TO BE UPDATE
