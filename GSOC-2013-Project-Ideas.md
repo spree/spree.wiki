@@ -10,6 +10,20 @@ When writing your proposal or asking for help from the general Spree community d
 
 ## Possible Ideas for a Project
 
+### Theme Market
+
+_Summary:_ 
+
+Other existing ecommerce has a large number of theme market that sell commercial and free theme. The goal is to create a market place portal that allow theme designers to share or sell their themes easily.
+
+_Ideal For:_ 
+
+Someone who has CMS and payment gateway.
+
+_Technologies Involved:_ 
+
+JS, Ruby, CSS
+
 ### Automatically listing products to Google Shopping directory
 
 _Summary:_ 
