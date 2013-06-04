@@ -14,7 +14,6 @@ This document will eventually detail the full release procedure for Spree.
 1. Update version number in the files above to next version.beta (1.1.7.beta) -- DO NOT TAG
 1. Checkout the tag commit
    * `git checkout gitref`
-1. Build the Gem
 1. `bundle exec rake gem:install`
 1. `gem list spree` to verify all the components were built
 1. Verify local build with new rails app
