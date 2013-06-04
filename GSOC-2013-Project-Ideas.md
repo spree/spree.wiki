@@ -10,6 +10,20 @@ When writing your proposal or asking for help from the general Spree community d
 
 ## Possible Ideas for a Project
 
+### Automatically listing products to Google Shopping directory
+
+_Summary:_ 
+
+Spree has no integration with Google Shopping for syncing products, with Google Product Listing Ads for creating product ads and list products on Google Shopping. The goal is to provide an intuitive interface to set up Google Shopping hook.
+
+_Ideal For:_ 
+
+Someone who has familiarity with Web App integration
+
+_Technologies Involved:_ 
+
+JS, Ruby, HTTP API
+
 ### Create Spree libraries in languages other than Ruby
 
 _Summary:_ 
