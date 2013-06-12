@@ -11,7 +11,7 @@ This document will eventually detail the full release procedure for Spree.
    * `core/lib/spree/core/version.rb`
 1. `bundle exec rake gem:install`
 1. `gem list spree` to verify all the components were built
-1. Verify local build with new rails app
+1. Verify local build with new rails app: Run through a checkout and smoke test it. Click around.
 1. Tag git repository
    * `git tag v2.0.1`
 1. Update version number in the files above to next version.beta (2.0.2.beta) -- DO NOT TAG
