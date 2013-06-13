@@ -10,6 +10,24 @@ When writing your proposal or asking for help from the general Spree community d
 
 ## Possible Ideas for a Project
 
+### Support Rails 4
+
+_Summary:_ 
+
+Rails 4 is going to release very soon. ETA 25th June 2013. It is a good idea to port it work with Rails 4. There are many things we could improve such as:
+
+* Strong Parameters
+* Russian-doll caching
+* Streaming PJAX
+
+_Ideal For:_ 
+
+Someone who is familiar with Rails
+
+_Technologies Involved:_ 
+
+JS, Ruby, CSS, Rails
+
 ### Theme Market
 
 _Summary:_ 
