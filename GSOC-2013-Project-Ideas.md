@@ -10,19 +10,15 @@ When writing your proposal or asking for help from the general Spree community d
 
 ## Possible Ideas for a Project
 
-### Support Rails 4
+### Integration with Twitter Card
 
 _Summary:_ 
 
-Rails 4 is going to release very soon. ETA 25th June 2013. It is a good idea to port it work with Rails 4. There are many things we could improve such as:
-
-* Strong Parameters
-* Russian-doll caching
-* Streaming PJAX
+Twitter Product Card (https://dev.twitter.com/docs/cards/types/product-card) is a very good way to share products and drive sales. A simple and elegant integration with Spree would make life much easier for everyone.
 
 _Ideal For:_ 
 
-Someone who is familiar with Rails
+Someone who is familiar with Rails, RESTful API and Spree
 
 _Technologies Involved:_ 
 
