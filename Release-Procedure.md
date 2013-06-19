@@ -9,6 +9,7 @@ This document will eventually detail the full release procedure for Spree.
    * `SPREE_VERSION`
    * `cmd/lib/spree_cmd/extension.rb`
    * `core/lib/spree/core/version.rb`
+1. Update all CHANGELOG files
 1. `bundle exec rake gem:install`
 1. `gem list spree` to verify all the components were built
 1. Verify local build with new rails app: Run through a checkout and smoke test it. Click around.
