@@ -19,6 +19,7 @@ This document will eventually detail the full release procedure for Spree.
 1. Checkout the tag commit
    * `git checkout gitref`
 1. Ensure spree_auth_devise is updated with a new stable branch if releasing a new minor version. (This is in cmd's `installer.rb`)
+1. Ditto for `extension.rb`
 1. Ensure spree_gateway is ditto ^
 1. Point places in Spree reference spree_auth_devise to new stable branch.
 1. `bundle exec rake gem:release`
