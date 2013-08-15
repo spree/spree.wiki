@@ -24,3 +24,4 @@ This document will eventually detail the full release procedure for Spree.
 1. Point places in Spree reference spree_auth_devise to new stable branch.
 1. `bundle exec rake gem:release`
 1. Tag and deploy new versions of the guides
+1. Update #spree channel topic
