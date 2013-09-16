@@ -14,7 +14,7 @@ This document will eventually detail the full release procedure for Spree.
 1. `gem list spree` to verify all the components were built
 1. Verify local build with new rails app: Run through a checkout and smoke test it. Click around.
 1. Tag git repository
-   * `git tag v2.0.1`
+   * (for example: `git tag v2.0.1`)
 1. Update version number in the files above to next version.beta (2.0.2.beta) -- DO NOT TAG
 1. Checkout the tag commit
    * `git checkout gitref`
