@@ -23,7 +23,16 @@ This document will eventually detail the full release procedure for Spree.
 1. Ditto for `extension.rb`
 1. Ensure spree_gateway is ditto ^
 1. Point places in Spree reference spree_auth_devise to new stable branch.
+1. Generate a brand new Rails application, run `rails g spree:install` and vet that it's OK.
+1. Ditto, but run `spree install --auto-accept`.
 1. `bundle exec rake gem:release`
 1. Tag and deploy new versions of the guides
 1. Update [alerts.spreecommerce.com](http://alerts.spreecommerce.com)
 1. Update #spree channel topic
+
+## Smoke Testing Release
+
+1. Add a product to the cart.
+1. Run through the checkout with a check payment.
+1. Repeat for a different product with a credit card payment.
+1. Sign in to the admin backend and click through.
