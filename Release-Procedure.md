@@ -14,6 +14,7 @@ This document will eventually detail the full release procedure for Spree.
 1. Update installer.rb: Ensure spree_auth_devise is updated with a new stable branch if releasing a new minor version.
 1. Ditto for `extension.rb`.
 1. Ensure spree_gateway is ditto ^
+1. Update Sandbox script to point to correct branch.
 1. Point places in Spree reference spree_auth_devise to new stable branch.
 1. `bundle exec rake gem:install`
 1. `gem list spree` to verify all the components were built
