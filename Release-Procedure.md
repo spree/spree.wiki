@@ -29,7 +29,7 @@ This document will eventually detail the full release procedure for Spree.
 1. Generate a brand new Rails application, run `rails g spree:install` and vet that it's OK.
 1. Ditto, but run `spree install --auto-accept`.
 1. `bundle exec rake gem:release`
-1. Tag and deploy new versions of the guides
+1. Deploy new versions of the guides from latest relevant branches (i.e. 2-1-x, master, etc.)
 1. Update [alerts.spreecommerce.com](http://alerts.spreecommerce.com)
 1. Update #spree channel topic
 
