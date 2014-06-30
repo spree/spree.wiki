@@ -19,6 +19,8 @@ This document will eventually detail the full release procedure for Spree.
 1. `bundle exec rake gem:install`
 1. `gem list spree` to verify all the components were built
 1. Verify local build with new rails app: Run through a checkout and smoke test it. Click around.
+  1. Generate a brand new Rails application, run `rails g spree:install` and vet that it's OK.
+  1. Ditto, but run `spree install --auto-accept`.
 1. Verify extensions can be generated (`spree extension <name>`)
 1. Verify extensions can have dummy app's generated (`bundle exec rake test_app`)
 1. Tag git repository
@@ -26,10 +28,8 @@ This document will eventually detail the full release procedure for Spree.
 1. Update version number in the files above to next version.beta (2.0.2.beta) -- DO NOT TAG
 1. Checkout the tag commit
    * `git checkout gitref`
-1. Generate a brand new Rails application, run `rails g spree:install` and vet that it's OK.
-1. Ditto, but run `spree install --auto-accept`.
 1. `bundle exec rake gem:release`
-1. Deploy new versions of the guides from latest relevant branches (i.e. 2-1-x, master, etc.)
+1. Deploy new versions of the guides from latest relevant branches (i.e. 2-3-x, master, etc.)
 1. Update [alerts.spreecommerce.com](http://alerts.spreecommerce.com)
 1. Update #spree channel topic
 
