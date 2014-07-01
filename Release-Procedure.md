@@ -29,6 +29,7 @@ This document will eventually detail the full release procedure for Spree.
 1. Checkout the tag commit
    * `git checkout gitref`
 1. `bundle exec rake gem:release`
+1. Push tags to GitHub: `git push origin --tags`
 1. Deploy new versions of the guides from latest relevant branches (i.e. 2-3-x, master, etc.)
 1. Update [alerts.spreecommerce.com](http://alerts.spreecommerce.com)
 1. Update #spree channel topic
