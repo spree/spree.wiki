@@ -33,6 +33,7 @@ This document will eventually detail the full release procedure for Spree.
 1. Deploy new versions of the guides from latest relevant branches (i.e. 2-3-x, master, etc.)
 1. Update [alerts.spreecommerce.com](http://alerts.spreecommerce.com)
 1. Update #spree channel topic
+1. Update extension registry
 
 ## Smoke Testing Release
 
