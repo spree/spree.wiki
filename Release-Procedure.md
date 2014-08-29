@@ -1,6 +1,6 @@
-This document will eventually detail the full release procedure for Spree.
+This document intends to detail the full release procedure for Spree. Any missing steps or changes to the procedure should be updated here.
 
-Major/Minor Release:
+# Major/Minor Release:
 
 1. All deprecations in the previous release (i.e. things marked with a deprecation warning) are now removable. Ensure that this has happened.
 1. Check if TODOs can become TODONEs.
@@ -36,7 +36,7 @@ Major/Minor Release:
 1. Update #spree channel topic
 1. Update extension registry
 
-Patch Release:
+# Patch Release:
 
 1. ALL BUILDS ARE GREEN.
 1. Update version number in generation message in the following files:
