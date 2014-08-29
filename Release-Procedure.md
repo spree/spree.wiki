@@ -39,6 +39,7 @@ This document intends to detail the full release procedure for Spree. Any missin
 # Patch Release:
 
 1. ALL BUILDS ARE GREEN.
+1. Update README with correct branches + Rails versions.
 1. Update version number in generation message in the following files:
    * `SPREE_VERSION`
    * `cmd/lib/spree_cmd/extension.rb`
