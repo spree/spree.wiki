@@ -13,6 +13,7 @@ This document intends to detail the full release procedure for Spree. Any missin
    * `SPREE_VERSION`
    * `cmd/lib/spree_cmd/extension.rb`
    * `core/lib/spree/core/version.rb`
+1. Git commit updates.
 1. Update installer.rb: Ensure spree_auth_devise is updated with a new stable branch if releasing a new minor version.
 1. Ditto for `extension.rb`.
 1. Ensure spree_gateway is ditto ^
@@ -47,6 +48,7 @@ This document intends to detail the full release procedure for Spree. Any missin
    * `SPREE_VERSION`
    * `cmd/lib/spree_cmd/extension.rb`
    * `core/lib/spree/core/version.rb`
+1. Git commit updates.
 1. `bundle exec rake gem:install`
 1. `gem list spree` to verify all the components were built
 1. Verify local build with new rails app: Run through a checkout and smoke test it. Click around.
