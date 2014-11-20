@@ -19,7 +19,7 @@ This document intends to detail the full release procedure for Spree. Any missin
 1. Update Sandbox script to point to correct branch.
 1. Point places in Spree reference spree_auth_devise to new stable branch.
 1. Update contributing.md Release Policy section for latest stable branch. 
-1. `bundle exec rake gem:install`
+1. `bundle update; bundle exec rake gem:install`
 1. `gem list spree` to verify all the components were built
 1. Verify local build with new rails app: Run through a checkout and smoke test it. Click around.
   1. Generate a brand new Rails application, run `rails g spree:install` and vet that it's OK.
@@ -49,7 +49,7 @@ This document intends to detail the full release procedure for Spree. Any missin
    * `cmd/lib/spree_cmd/extension.rb`
    * `core/lib/spree/core/version.rb`
 1. Git commit updates.
-1. `bundle exec rake gem:install`
+1. `bundle update; bundle exec rake gem:install`
 1. `gem list spree` to verify all the components were built
 1. Verify local build with new rails app: Run through a checkout and smoke test it. Click around.
   1. Generate a brand new Rails application, run `rails g spree:install` and vet that it's OK.
