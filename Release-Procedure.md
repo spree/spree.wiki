@@ -14,7 +14,6 @@ This document intends to detail the full release procedure for Spree. Any missin
    * `cmd/lib/spree_cmd/extension.rb`
    * `core/lib/spree/core/version.rb`
 1. Update `cmd/lib/spree_cmd/installer.rb`: Ensure spree_auth_devise & spree_gateway are updated with a new stable branch.
-1. Ditto for `extension.rb`.
 1. Update `lib/sandbox.sh` script to point to correct branch.
 1. Update `CONTRIBUTING.md` & `guides/content/developer/source/contributing.md` Release Policy section for latest stable branch. 
 1. `bundle update; bundle exec rake gem:install`
@@ -30,6 +29,7 @@ This document intends to detail the full release procedure for Spree. Any missin
    * `SPREE_VERSION`
    * `cmd/lib/spree_cmd/extension.rb`
    * `core/lib/spree/core/version.rb`
+1. Update `cmd/lib/spree_cmd/installer.rb`: Ensure spree_auth_devise & spree_gateway are updated back to branch.
 1. Checkout the tag commit
    * `git checkout gitref`
 1. `bundle exec rake gem:release`
