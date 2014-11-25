@@ -13,7 +13,7 @@ This document intends to detail the full release procedure for Spree. Any missin
    * `SPREE_VERSION`
    * `cmd/lib/spree_cmd/extension.rb`
    * `core/lib/spree/core/version.rb`
-1. Update  Ensure spree_auth_devise & spree_gateway references are updated with a new stable branches in:
+1. Ensure spree_auth_devise & spree_gateway references updated with new stable branch in:
    * `cmd/lib/spree_cmd/installer.rb`
    * `cmd/lib/spree_cmd/templates/extension/Gemfile` 
    * `lib/sandbox.sh`
