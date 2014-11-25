@@ -49,7 +49,7 @@ This document intends to detail the full release procedure for Spree. Any missin
 
 1. ALL BUILDS ARE GREEN.
 1. Update README with correct branches + Rails versions.
-1. Update version number in generation message in the following files & git commit updates:
+1. Update version number in generation message in the following files:
    * `SPREE_VERSION`
    * `cmd/lib/spree_cmd/extension.rb`
    * `core/lib/spree/core/version.rb`
@@ -63,10 +63,11 @@ This document intends to detail the full release procedure for Spree. Any missin
 1. Verify extensions can have dummy app's generated (`bundle exec rake test_app`)
 1. Tag git repository
    * (for example: `git tag v2.0.1`)
-1. Update version number in the following files for the next version.beta (2.0.2.beta) & git commit updates -- DO NOT TAG:
+1. Update version number in the following files for the next version.beta (2.0.2.beta):
    * `SPREE_VERSION`
    * `cmd/lib/spree_cmd/extension.rb`
    * `core/lib/spree/core/version.rb`
+1. git commit updates -- DO NOT TAG.
 1. Checkout the tag commit
    * `git checkout gitref`
 1. `bundle exec rake gem:release`
