@@ -7,15 +7,18 @@ This document intends to detail the full release procedure for Spree. Any missin
 1. Anything that *should* be deprecated by the *next* release should be marked with a deprecation warning *now*. Nothing that people rely on should ever be removed in a patch or minor release *without* a deprecation warning.
 1. ALL BUILDS ARE GREEN.
 1. Update the Getting Started guide to specify correct version of Rails.
-1. Update all CHANGELOG files
-1. Update README with correct branches + Rails versions
-1. Update version number in generation message in the following files & git commit updates:
+1. Update all CHANGELOG files.
+1. Update README with correct branches + Rails versions.
+1. Update version number in generation message in the following files:
    * `SPREE_VERSION`
    * `cmd/lib/spree_cmd/extension.rb`
    * `core/lib/spree/core/version.rb`
-1. Update `cmd/lib/spree_cmd/installer.rb`: Ensure spree_auth_devise & spree_gateway are updated with a new stable branch.
-1. Update `lib/sandbox.sh` script to point to correct branch.
-1. Update `CONTRIBUTING.md` & `guides/content/developer/source/contributing.md` Release Policy section for latest stable branch. 
+1. Update  Ensure spree_auth_devise & spree_gateway references are updated with a new stable branches in:
+   * `cmd/lib/spree_cmd/installer.rb`
+   * `cmd/lib/spree_cmd/templates/extension/Gemfile` 
+   * `lib/sandbox.sh`
+1. Update `CONTRIBUTING.md` & `guides/content/developer/source/contributing.md` Release Policy section for latest stable branch.
+1. git commit updates.
 1. `bundle update; bundle exec rake gem:install`
 1. `gem list spree` to verify all the components were built
 1. Verify local build with new rails app: Run through a checkout and smoke test it. Click around.
