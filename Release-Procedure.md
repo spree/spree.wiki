@@ -17,7 +17,7 @@ This document intends to detail the full release procedure for Spree. Any missin
    * `cmd/lib/spree_cmd/installer.rb`
    * `cmd/lib/spree_cmd/templates/extension/Gemfile` 
    * `lib/sandbox.sh`
-1. Update `CONTRIBUTING.md` & `guides/content/developer/source/contributing.md` Release Policy section for latest stable branch.
+1. Update `guides/content/developer/source/contributing.md` Release Policy section for latest stable branch.
 1. git commit updates.
 1. `bundle update; bundle exec rake gem:install`
 1. `gem list spree` to verify all the components were built
