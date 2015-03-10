@@ -40,9 +40,9 @@ This document intends to detail the full release procedure for Spree. Any missin
 1. git commit updates -- DO NOT TAG.
 1. Push tags to GitHub: `git push origin --tags`
 1. Deploy new versions of the guides from latest relevant branches (i.e. 2-3-x, master, etc.)
-1. Update #spree channel topic
 1. Update extension registry
 1. Add release to github https://github.com/spree/spree/releases
+1. Post to Blog, Mailing List, Twitter
 
 # Patch Release:
 
