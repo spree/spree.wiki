@@ -1,5 +1,3 @@
-# Spree Commerce development roadmap 2016
-
 ## Goals
 
 1. **Support the current contributor community and businesses running Spree**
