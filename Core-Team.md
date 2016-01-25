@@ -2,6 +2,22 @@
 
 Spree has a core team of contributors whose members work together to maintain the source code and provide support to the Spree community. Individuals are invited to join the core team based on the volume and quality of the code contributed to the project as well as their sustained efforts in improving the overall quality of the Spree community. There are over hundred different contributors to the Spree project. The core team is essential in maintaining order as well as helping to run the growing infrastructure required for the project.
 
+### Damian Legawiec (aka [damianlegawiec](https://github.com/damianlegawiec))
+Damian Legawiec is a Ruby on Rails, Spree, React architect and developer of scalable e-commerce apps. Previously founder of a Spree-based P2P consumer electronics marketplace startup with over 300k registered users. Raised funding from various Seed/VC funds. Exited early 2014. Co-founded [Spark Solutions](http://sparksolutions.co) crafting fully customized mobile-ready front-ends for great, industry-relevant user experience, highly scalable back-ends for high-traffic, high-volume stores or marketplaces.
+
+### Priyank Gupta (aka [priyank-gupta](https://github.com/priyank-gupta))
+Priyank Gupta has been playing with Ruby for fun and Rails for profit since 2011 when he started web development professionally. He has been working with Spree since version 0.70.x and built a number of Spree based eCommerce applications since then. He has also built, contributed and assisted many Spree extensions. Priyank is from New Delhi, India.
+
+### Jitendra Rai (aka [jitendra](https://github.com/jitendra))
+Jitendra is working with Ruby on Rails since 2008. His interests include patterns, optimization and scaling. He has been part of and led teams developing many large scale applications. His favorite pastimes are reading and traveling.
+
+### Michal Markiewicz (aka [mafi88](https://github.com/mafi88))
+Michal is a back-end Ruby and Rails developer who enjoys solving complex algorithmic and data processing challenges not only in e-commerce applications. He is the lead developer of the official PayPal Express and Braintree v.zero extension for Spree to be opensourced soon for both Spree 3.x and 2.x.
+
+## Core Alumni
+
+The following are people who have been core members of Spree, but have now moved on to other things. We thank them for their contributions.
+
 ### Sean Schofield (aka [schof](https://github.com/schof))
 
 ![Sean Schofield](https://secure.gravatar.com/avatar/6e0df11a3326dfcf8e81f05ffd3f5502?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
@@ -38,10 +54,6 @@ BIO TO BE UPDATE
 
 BIO TO BE UPDATE
 
-## Core Alumni
-
-The following are people who have been core members of Spree, but have now moved on to other things. We thank them for their contributions.
-
 ### Paul Callaghan (aka [paulcc](https://github.com/paulcc))
 
 ![Paul Callaghan](https://secure.gravatar.com/avatar/e15b99a7c8446e9c87131d687953b97d?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
@@ -65,4 +77,3 @@ David North has working in web development professionally since 1999, originally
 ![Roman Smirnov](https://secure.gravatar.com/avatar/40856656035c2d76916c526ad8aa6b87?s=210&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-user-210.png)
 
 Roman Smirnov graduated from Tver State University with a major in condensed matter physics. In addition to studying physics he also began programming in Delphi. A few years later Roman switched to C# (for desktop apps) and PHP (for web apps.) In late 2007, Roman became interested in Ruby and started studying Rails in Early 2008. Roman now works part time for Rails Dog and has transitioned his Russian-based web studio from PHP to Ruby. Roman is located in Tver, Russia.
-
