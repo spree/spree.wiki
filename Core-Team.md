@@ -6,10 +6,10 @@ Spree has a core team of contributors whose members work together to maintain th
 Damian Legawiec is a Ruby on Rails, Spree, React architect and developer of scalable e-commerce apps. Previously founder of a Spree-based P2P consumer electronics marketplace startup with over 300k registered users. Raised funding from various Seed/VC funds. Exited early 2014. Co-founded [Spark Solutions](http://sparksolutions.co) crafting fully customized mobile-ready front-ends for great, industry-relevant user experience, highly scalable back-ends for high-traffic, high-volume stores or marketplaces.
 
 ### Priyank Gupta (aka [priyank-gupta](https://github.com/priyank-gupta))
-Priyank Gupta has been playing with Ruby for fun and Rails for profit since 2011 when he started web development professionally with [Vinsol](http://vinsol.com). He has been working with Spree since version 0.70.x and built a number of Spree based eCommerce applications since then. He has also built, contributed and assisted many Spree extensions. Priyank is from New Delhi, India.
+Priyank Gupta has been playing with Ruby for fun and Rails for profit since 2011 when he started web development professionally with [VinSol](http://vinsol.com). He has been working with Spree since version 0.70.x and built a number of Spree based eCommerce applications since then. He has also built, contributed and assisted many Spree extensions. Priyank is from New Delhi, India.
 
 ### Jitendra Rai (aka [jitendra](https://github.com/jitendra))
-Jitendra is working with Ruby on Rails since 2008 with [Vinsol](http://vinsol.com). His interests include patterns, optimization and scaling. He has been part of and led teams developing many large scale applications. His favorite pastimes are reading and traveling.
+Jitendra is working with Ruby on Rails since 2008 with [VinSol](http://vinsol.com). His interests include patterns, optimization and scaling. He has been part of and led teams developing many large scale applications. His favorite pastimes are reading and traveling.
 
 ### Michal Markiewicz (aka [mafi88](https://github.com/mafi88))
 Michal is a back-end Ruby and Rails developer who enjoys solving complex algorithmic and data processing challenges not only in e-commerce applications. He is the lead developer of the official PayPal Express and Braintree v.zero extension for Spree to be opensourced soon for both Spree 3.x and 2.x.
