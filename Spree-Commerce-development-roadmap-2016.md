@@ -52,25 +52,26 @@
     * security patches
     * adding missing specs and fixing current ones
 5. **Spree 3.1**
-    * all of the changes done by JDutil and other collaborators (https://github.com/spree/spree/commits/master/guides/content/release_notes/3_1_0.md)
+    * all of the changes done by @jdutil and other collaborators (https://github.com/spree/spree/commits/master/guides/content/release_notes/3_1_0.md)
     * performance optimizations
-    * store credits in core (let's continue work started in https://github.com/spree/spree/pull/5917)
+    * store credits in core ( https://github.com/spree/spree/pull/5917 )
     * Oot of Stock product pages better handling ( https://github.com/spree/spree/issues/6941 )
+    * full page caching
+    * RWD emails ( https://github.com/spree/spree/pull/7010 )
 6. **Spree 3.2**
     * Rails 5 support
     * Ruby 2.3 support
     * other dependencies update
     * backward-compatible with Spree 3.0 in most cases (for gems/extensions developers - easy transition)
-    * address book in core
     * multiple codes per promotion - code generator
     * roles / permissions management for admin
-    * full page caching
-    * new RWD layout for frontend
+    * RWD admin panel
 7. **Spree 3.3**
     * API migration from Rabl to Active Model Serializers - Solidus team already started this one (https://github.com/wildcardlabs/solidus_json_api) - maybe some cooperation?
         * AMS will be standard for any Rails 5+ apps
         * Rabl is not popular and it’s really hard to work with (that’s the general agreement)
     * Bootstrap 4 for frontend and backend
+    * new RWD layout for frontend
 
 ## Timeline
 1. **Q1 2016**
