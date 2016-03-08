@@ -1,3 +1,7 @@
+## [Public roadmap](https://trello.com/b/ta4WU3AX/spree-roadmap)
+
+Vote & comment on features you want to include in future Spree Open Source releases. Every vote counts!
+
 ## Goals
 
 1. **Support the current contributor community and businesses running Spree**
@@ -26,7 +30,7 @@
     * development status
     * Core Team discussions
 2. **Public communication**
-    * anyone can take a look on Core Team work 
+    * anyone can take a look at Core Team work 
         * GitHub notifications
         * CircleCi notifications
     * anyone can communicate with the Core Team
@@ -103,5 +107,6 @@
 
   * Slack public channels: http://slack.spreecommerce.com/
   * Spree Mailing List: https://groups.google.com/forum/#!forum/spree-user 
+  * Trello board with voting & commenting on roadmap features: https://trello.com/b/ta4WU3AX/spree-roadmap
 
 In the spirit of [free software](http://www.fsf.org/licensing/essays/free-sw.html), **everyone** is encouraged to help improve this project. New Core Team members are welcome. You too can make history and join the Core Team. 
