@@ -5,6 +5,10 @@ Spree has a core team of contributors whose members work together to maintain th
 ### Damian Legawiec (aka [damianlegawiec](https://github.com/damianlegawiec))
 Damian Legawiec is a Ruby on Rails, Spree, React architect and developer of scalable e-commerce apps. Previously founder of a Spree-based P2P consumer electronics marketplace startup with over 300k registered users. Raised funding from various Seed/VC funds. Exited early 2014. Co-founded [Spark Solutions](http://sparksolutions.co) crafting fully customized mobile-ready front-ends for great, industry-relevant user experience, highly scalable back-ends for high-traffic, high-volume stores or marketplaces.
 
+### Bartosz Bonisławski (aka [bbonislawski](https://github.com/bbonislawski))
+
+Bartosz Bonisławski is a passionate senior Ruby developer. Curious about programming since early childhood, he had some experience with Lua, PHP and .NET before switching to the Ruby world. He's currently involved in development of Spree open source and you can find him on [Spree Commerce Slack](http://slack.spreecommerce.org/) answering all kinds of questions. He loves meeting his fellow developers, so don't be surprised to find him at your local meetup or a conference. Working for [Spark Solutions](http://sparksolutions.co) on open source projects.
+
 ### Maria Syczewska (aka [symarys](https://github.com/symarys))
 
 Maria Syczewska is a senior Ruby on Rails & Spree developer working for [Spark Solutions](http://sparksolutions.co). She successfully developed and launched several large Spree stores at Spark before joining Spree Core Team where she manages the development of Spree extensions located in [spree-contrib](github.com/spree-contrib) directory. 
