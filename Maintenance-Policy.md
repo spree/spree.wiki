@@ -22,19 +22,19 @@ Only the latest release series will receive bug fixes. When enough bugs are fixe
 
 In special situations, where someone from the Core Team agrees to support more series, they are included in the list of supported series.
 
-Currently included series: **4.0.Z**.
+Currently included series: **4.2.Z**.
 
 ## 3 Security Issues
 Releases designed for the last 3 Ruby on Rails releases are always supported.
 
 These releases are created by taking the last released version, applying the security patches, and releasing. Those patches are then applied to the end of the x-y-stable branch. For example, a theoretical 1.2.3 security release would be built from 1.2.2, and then added to the end of 1-2-stable. This means that security releases are easy to upgrade to if you're running the latest version of Rails.
 
-Currently included series: **4.0.Z** (Rails 6.0), **3.7.Z** (Rails 5.2), **3.5.Z** (Rails 5.1)
+Currently included series: **4.2.Z**, **4.1.Z**, **4.0.Z**
 
 ## 4 Severe Security Issues
 The classification of the security issue is judged by the core team.
 
-Currently included series: **4.0.Z** (Rails 6.0), **3.7.Z** (Rails 5.2), **3.5.Z** (Rails 5.1) and 3.2.Z (Rails 5.0).
+Currently included series:  **4.2.Z**, **4.1.Z**, **4.0.Z** **3.7.Z**
 
 ## 5 Unsupported Release Series
 When a release series is no longer supported, it's your own responsibility to deal with bugs and security issues. We may provide backports of the fixes and publish them to git, however, there will be no new versions released. If you are not comfortable maintaining your own versions, you should upgrade to a supported version.
