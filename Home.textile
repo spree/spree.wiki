@@ -1,8 +1,8 @@
 !https://spreecommerce.org/img/spree-logo.png?1321130074!
 **Welcome Github User!**
 
-Spree is a complete open source commerce solution for Ruby on Rails. It is contributed by hundred difference contributors and maintained by the "Core Team":https://github.com/spree/spree/wiki/Core-Team. Feel free to "fork" this project and use it to provide patches and other improvements for the project.
+Spree is a complete open-source commerce solution for Ruby on Rails. It is contributed by hundred different contributors and maintained by the "Core Team":https://github.com/spree/spree/wiki/Core-Team. Feel free to "fork" this project and use it to provide patches and other improvements for the project.
 
-Please visit our website to learn more about "Spree: Scalable, modular, API-driven Open Source Ecommerce framework for Ruby on Rails":http://spreecommerce.org
+Please visit our website to learn more about "Spree: Scalable, modular, API-driven Open Source Ecommerce framework for Ruby on Rails":https://spreecommerce.org
 
-We have "comprehensive documentation":http://guides.spreecommerce.org/ on the main site. Please use this documentation instead of the wiki.
+We have "comprehensive documentation":https://guides.spreecommerce.org/ on the main site. Please use this documentation instead of the wiki.
